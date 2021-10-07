@@ -4,4 +4,4 @@
 
 [BACS](https://github.com/justintruongt/IT-115-Wiki-Page---Group-1-/wiki/Gracia's-Page-(-BACS))
 
-[BAS] (https://github.com/justintruongt/IT-115-Wiki-Page---Group-1-/wiki/Biruk's-Page-(BAS))
+[BAS](https://github.com/justintruongt/IT-115-Wiki-Page---Group-1-/wiki/Biruk's-Page-(BAS))
