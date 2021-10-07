@@ -4,14 +4,14 @@ Code Camps are free to attend, and they typically do not take place during the w
 
                                                
 * **SoCal Code Camp**:  SoCal Code Camp is a community-driven software and technology conference that takes place over the course of a weekend once a year at USC
-* Silicon Valley Code Camp
- * Vermont Code Camp
-  * Twin Cities Code Camp
-  * Chicago Code Camp
-  * Boise Code Camp
-  * Nebraska Code Camp
-  * Southwest Florida Net Code Camp
-  * Utah Code Camp
-  * Southern Utah Code Camp
-  * Southern Ohio Code Camp
+* **Silicon Valley Code Camp**
+ * **Vermont Code Camp**
+  * **Twin Cities Code Camp**
+  * **Chicago Code Camp**
+  * **Boise Code Camp**
+  * **Nebraska Code Camp**
+  * **Southwest Florida Net Code Camp**
+  * **Utah Code Camp**
+  *** Southern Utah Code Camp**
+  * **Southern Ohio Code Camp**
                                  
