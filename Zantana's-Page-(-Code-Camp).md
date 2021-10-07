@@ -2,6 +2,16 @@ Code Camp is a form of unconference. Originally begun with the goal of helping d
 
 Code Camps are free to attend, and they typically do not take place during the workweek. So it is very helpful for students. Not many students have that much money to attend college. So this is a great opportunity to take. Like most unconferences, Code Camps are focused on the local or regional development community. Presenters are typically also members of the community. Presentation topics are suggested by attendees, and often presented by those who originally suggest them. There are many types of code camps.
 
-                                                1. SoCal Code Camp
-                                                1. Socal
+                                               
+* SoCal Code Camp
+* Silicon Valley Code Camp
+ * Vermont Code Camp
+  * Twin Cities Code Camp
+  * Chicago Code Camp
+  * Boise Code Camp
+  * Nebraska Code Camp
+  * Southwest Florida Net Code Camp
+  * Utah Code Camp
+  * Southern Utah Code Camp
+  * Southern Ohio Code Camp
                                  
