@@ -3,6 +3,7 @@
 https://www.genesee.edu/home/academics/programs/human/difference-between-degrees/
 
 Self-Taught: 
+
 https://www.geeksforgeeks.org/why-you-should-become-a-self-taught-programmer/
 
 https://www.monster.com/career-advice/article/learn-how-to-code-online
