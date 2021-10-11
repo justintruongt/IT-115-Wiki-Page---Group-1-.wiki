@@ -13,7 +13,7 @@ Code Camps are free to attend, and they typically do not take place during the w
   * **Southwest Florida Net Code Camp**
   * **Utah Code Camp**
   *** Southern Utah Code Camp**
-  ***Southern Ohio Code Camp**
+  * **Southern Ohio Code Camp**
 Code camp has a 3,000-hour, 10 certification-long software engineering curriculum. On December    
 
                                  
