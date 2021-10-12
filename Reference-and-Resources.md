@@ -1,6 +1,9 @@
 # Here is the Reference and Resources
 
+AAS:
 https://www.genesee.edu/home/academics/programs/human/difference-between-degrees/
+
+https://www.cleveland.edu/blog-post/~post/types-of-college-degrees-the-two-year-aas-degree-20180315/
 
 **Self-Taught:** 
 
