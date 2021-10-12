@@ -19,8 +19,8 @@ In a Washington Post posted in 2016, 50,000 developer from 78 countries took a s
 
 Average Salaries by type of Education: 
 
-**1.	Boot Camp: 12,493**
-**2.	BS or BA degree in Computer Science: 08,143**
-**3.	Self-taught: 03,801 **
+**1.	Boot Camp: $112,493**
+**2.	BS or BA degree in Computer Science: $108,143**
+**3.	Self-taught: $103,801 **
 
 Despite self-taught being the lowest average salaries among the other 2 options. The value of self-taught is understated as it takes a lot of mental fortitude and problem solving on your own to get to that point comparatively to the other choices that have the additional resources but could miss a few concepts that a self-taught have learned. Self-taught is a great choice for individuals that are ambitious and have the patience to go through numerous courses available to them. 
