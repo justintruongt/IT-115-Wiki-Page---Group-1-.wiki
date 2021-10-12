@@ -7,6 +7,6 @@ Email Address: jtruong000@sea.yearup.org
 
 Email Address: zkahsay@sea.yearup.org
 
-Gracia Biselele:
+**Gracia Biselele:**
 
 Email: Gbiselelesea@yearup.org
