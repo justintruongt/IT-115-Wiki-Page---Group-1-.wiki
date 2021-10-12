@@ -17,6 +17,7 @@ To be truly successfully in self-teaching you need to be disciplined and create 
 
 In a Washington Post posted in 2016, 50,000 developer from 78 countries took a survey identifying 69% of developers reported that they are partially self-taught, with 13% mentioned they were completely self-taught. 6.5% of developers who completed a full-time boot camp program, 7% were certified, and 43% either had BS or BA in computer science. 
 
+
 Average Salaries by type of Education: 
 
 1.	Boot Camp: $112,493
