@@ -24,4 +24,4 @@ Average Salaries by type of Education:
 2.	BS or BA degree in Computer Science: $108,143
 3.	Self-taught: $103,801 
 
-Despite self-taught being the lowest average salaries among the other 2 options. The value of self-taught is understated as it takes a lot of mental fortitude and problem solving on your own to get to that point comparatively to the other choices that have the additional resources but could miss a few concepts that a self-taught have learned. Self-taught is a great choice for individuals that are ambitious and have the patience to go through numerous courses available to them. 
+Despite self-taught being the lowest average salaries among the other 2 options. The value of self-taught is understated as it takes a lot of mental fortitude and problem solving on your own to get to that point, comparatively to the other choices that have the additional resources from Code Camp or Universities. However they can miss a few concepts that a self-taught may have learned from the many resources available. Self-taught is a great choice for individuals that are ambitious and have the patience to go through numerous courses available to them. 
