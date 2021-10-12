@@ -4,7 +4,11 @@ Here is our summary of our topic. BACS, BAS, AAS, Certificate, Code Camp, Self-T
 
 The sub-topics we have chosen are Code Camp, Self-Taught, BAS, and AAS. 
 
-Please refer to our Table of Contents on the right tab to view the given information. 
+Please refer to our: 
+
+[Table of Contents](https://github.com/justintruongt/IT-115-Wiki-Page---Group-1-/wiki/Table-of-Contents)
+
+[Contact Us](https://github.com/justintruongt/IT-115-Wiki-Page---Group-1-/wiki/Contact-Us)
 
 Have a great day! 
 
