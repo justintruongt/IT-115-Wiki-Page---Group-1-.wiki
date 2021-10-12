@@ -13,4 +13,14 @@ Why should I self-teach? Without the resources of professors and a structured cu
 9.	Udacity 
 10.	SQLZoo
 
+To be truly successfully in self-teaching you need to be disciplined and create a regime that will last you from 8 to 12 months to learn the basics of coding. Having a motivation behind why you want to code needs to be constantly reminded in order to achieve that goal. One of the best ways to learn to code from a self-teaching standpoint is work on projects as you will find a lot of troubleshoots in your work that is relatable to a real life on the job compared to some universities or boot camp you may encounter.  
+
 In a Washington Post posted in 2016, 50,000 developer from 78 countries took a survey identifying 69% of developers reported that they are partially self-taught, with 13% mentioned they were completely self-taught. 6.5% of developers who completed a full-time boot camp program, 7% were certified, and 43% either had BS or BA in computer science. 
+
+Average Salaries by type of Education: 
+
+1.	Boot Camp: $112,493
+2.	BS or BA degree in Computer Science: $108,143
+3.	Self-taught: $103,801 
+
+Despite self-taught being the lowest average salaries among the other 2 options. The value of self-taught is understated as it takes a lot of mental fortitude and problem solving on your own to get to that point comparatively to the other choices that have the additional resources but could miss a few concepts that a self-taught have learned. Self-taught is a great choice for individuals that are ambitious and have the patience to go through numerous courses available to them. 
