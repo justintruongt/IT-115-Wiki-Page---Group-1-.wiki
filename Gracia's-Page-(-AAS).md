@@ -5,7 +5,8 @@ The coursework for students in A.A.S. degree program is hands-on and involves ti
 
 This Program is designed for students seeking employment immediately upon graduation. Emphasis is placed on courses which enable the student to gain theoretical knowledge important for working in human services and to apply concepts to specialized populations of their interest. By choosing specific electives, students may concentrate in:
 
-* Computer Programming
+* Web Developer
+* Entry-Level Computer programming 
 * Child Care
 * Community services
 * Developmental disabilities
