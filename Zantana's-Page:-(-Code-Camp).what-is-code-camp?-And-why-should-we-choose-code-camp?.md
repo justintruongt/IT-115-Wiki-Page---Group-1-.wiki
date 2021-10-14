@@ -19,4 +19,10 @@ Code Camps are free to attend, and they typically do not take place during the w
 
 Code Camp has a 3,000-hour, 10 certification-long software engineering curriculum. Over 40,000 people have graduated since 2014, and many have found careers at top tech companies. So it's actually the best program to be enrolled in. So I would conclude this by saying code camp and other BootCamps enable students with little coding proficiency to focus on the most important aspects of coding and immediately apply their new coding skills to solve real-life problems. 
 
+
+
+
+
+
+                                                    
                                  
