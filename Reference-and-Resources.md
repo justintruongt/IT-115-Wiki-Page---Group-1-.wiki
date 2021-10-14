@@ -23,4 +23,8 @@ https://linksilk.com/p/conferences/535950e934a2ba7e832d5282
 
 https://en.wikipedia.org/wiki/FreeCodeCamp
 
+Images: 
+
+http://bweducation.businessworld.in/article/In-The-Era-Of-AI-How-Coding-Is-Most-Important-For-Students/22-10-2020-334405/
+
 
