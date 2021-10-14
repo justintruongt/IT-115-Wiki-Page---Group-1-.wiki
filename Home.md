@@ -1,3 +1,10 @@
+![](https://static.businessworld.in/article/article_extra_large_image/1592893567_3HWQ4D_Coding.jpg)
+
+
+
+
+
+
 Welcome to the IT 115 Group-1- wiki! This group consists of Zantana, Gracia, Biruk, and Justin. 
 
 Here is our summary of our topic. BACS, BAS, AAS, Certificate, Code Camp, Self-Taught...Which One To Choose And Why. 
